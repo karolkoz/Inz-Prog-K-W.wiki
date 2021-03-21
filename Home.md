@@ -4,7 +4,7 @@
 4. Języki programowania i użyte technologie: html, css, javascript, Bootstrap, PHP, MySQL
 5. Krótki opis funkcjonalności: 
 Strona jest przeznaczona dla ludzi chętnych do dzielenia się przepisami kulinarnymi z innymi.
-Główne funckje:
+Główne funkcje:
   -Dodawanie przepisów (pod kontrolą moderatora) z listą składników, opisem wykonania i zdjęciem przedstawiającym potrawę.
   -Wyszukiwanie przepisów według nazwy i/lub kategorii
   -Tworzenie kont użytkowników
