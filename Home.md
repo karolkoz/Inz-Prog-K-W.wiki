@@ -5,8 +5,8 @@
 5. Krótki opis funkcjonalności: 
 Strona jest przeznaczona dla ludzi chętnych do dzielenia się przepisami kulinarnymi z innymi.
 Główne funkcje:
-  -Dodawanie przepisów (pod kontrolą moderatora) z listą składników, opisem wykonania i zdjęciem przedstawiającym potrawę.
-  -Wyszukiwanie przepisów według nazwy i/lub kategorii
-  -Tworzenie kont użytkowników
-  -Lajkowanie przepisów innych i dodawanie ich do listy ulubionych
+  * Dodawanie przepisów (pod kontrolą moderatora) z listą składników, opisem wykonania i zdjęciem przedstawiającym potrawę.
+  * Wyszukiwanie przepisów według nazwy i/lub kategorii
+  * Tworzenie kont użytkowników
+  * Lajkowanie przepisów innych i dodawanie ich do listy ulubionych
 
