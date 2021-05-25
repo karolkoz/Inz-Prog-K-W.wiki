@@ -1,7 +1,7 @@
 1. Skład Grupy: Karol Kozłowski, Magdalena Wiechecka
 2. Temat projektu: Strona internetowa o przepisach kulinarnych
 3. Rodzaj aplikacji: webowa
-4. Języki programowania i użyte technologie: html, css, javascript, Bootstrap, PHP, Propel, MySQL
+4. Języki programowania i użyte technologie: html, css, javascript, AJAX, PHP, Propel, MySQL
 5. Krótki opis funkcjonalności: 
 Strona jest przeznaczona dla ludzi chętnych do dzielenia się przepisami kulinarnymi z innymi.
 Główne funkcje:
